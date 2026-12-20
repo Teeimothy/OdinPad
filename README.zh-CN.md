@@ -30,3 +30,7 @@
 **仅 Windows：**Windows 有时会把 Odin 识别成普通蓝牙手柄，而不是 XInput 手柄。OdinPad 显示「已连接」不能判断 Windows 当前用了哪个驱动，建议先在游戏或 Steam 中验证输入。
 
 [第三方许可说明](THIRD-PARTY.md)。OdinPad 为独立项目，与 AYN、Microsoft 或 Valve 无隶属关系。
+
+## 贡献者
+
+- **Ember**（AI 助手）：协助 OdinPad 的设计与开发、蓝牙排查、文档整理和发布。
