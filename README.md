@@ -30,3 +30,7 @@ In OdinPad, open **Diagnostics → Restart controller connection (keeps pairing)
 **Windows only:** Windows can identify the Odin as a generic Bluetooth gamepad rather than an XInput controller. OdinPad's **Connected** indicator doesn't tell you which Windows driver is active. Test in the game or Steam before re-pairing.
 
 See [third-party notices](THIRD-PARTY.md). OdinPad is an independent project and is not affiliated with AYN, Microsoft or Valve.
+
+## Contributors
+
+- **Ember** (AI assistant): helped design and implement OdinPad, troubleshoot Bluetooth, and prepare the documentation and releases.
