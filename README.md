@@ -2,34 +2,36 @@
 
 [简体中文](README.zh-CN.md)
 
-Turn your **AYN Odin 2 Portal into a Bluetooth Low Energy (BLE) gamepad** for Windows, Android, or another device that accepts BLE HID gamepads. OdinPad sends button and stick input to the connected device. It doesn't stream video or need a companion app.
+**One controller short? Grab your Android phone and play together.**
+
+OdinPad turns a compatible Android phone, tablet, or handheld into a Bluetooth gamepad for another device. Use the on-screen controls in **Touch Mode**, or use the built-in physical controls on an **AYN Odin 2 Portal**. OdinPad sends gamepad input over Bluetooth Low Energy (BLE HID); it doesn't stream video or require a companion app on the receiver.
+
+## Choose your build
+
+| What you want to use | Download |
+| --- | --- |
+| A phone or tablet as a touchscreen gamepad, or Touch Mode on a handheld | [OdinPad v0.2.0-rc.1 · Touch Preview](https://github.com/Teeimothy/OdinPad/releases/tag/v0.2.0-rc.1) |
+| Odin 2 Portal's physical controls on the stable release | [OdinPad v0.1.1 · Daily](https://github.com/Teeimothy/OdinPad/releases/tag/v0.1.1) |
+
+Touch Preview is a separate app and can sit alongside Daily. Use only one OdinPad build to connect at a time. The RC has been built and signature-verified, but this exact build hasn't completed hardware testing.
 
 ## Get started
 
-1. Install the **OdinPad** APK from [Releases](https://github.com/Teeimothy/OdinPad/releases) on your Odin.
-2. In your target device's **system Bluetooth settings**, add the Odin and confirm the pairing prompts. On Windows, choose **Add device → Bluetooth**. On Android, open Bluetooth settings and choose **Pair new device** or your device's equivalent.
-3. In OdinPad, grant **Nearby devices** permission if asked. Tap **Device**, select the paired device, then tap **Connect**. Confirm the device if prompted.
-4. Open a game that supports controllers. Press **A** and move and release the right stick. A Bluetooth connection alone doesn't prove the game receives input.
+1. Install OdinPad on the device you want to **use as a controller**. In the receiving device's system Bluetooth settings, add that device and confirm the pairing prompts on both sides.
+2. Open OdinPad and grant **Nearby devices** permission if asked. Select the paired receiver. In Daily, tap **Connect** if shown. Confirm the device if prompted.
+3. In the RC, open **Touch Mode** and hold the screen in landscape. Test **A** and the right stick in a controller tester or in the game **on the receiver** before playing. You can also open **Touch preview** while disconnected to try the layout locally.
 
-## Compatibility
+The touchscreen controller supports multitouch, Xbox- and PlayStation-style layouts, and saved custom positions. Switching layouts changes the on-screen controls, not the Bluetooth controller type.
 
-- **Windows 11:** XInput button and stick input and Steam's **Identify Controller** rumble were verified with an Odin 2 Portal running LineageOS.
-- **Android:** An Android device has recognized OdinPad as a Bluetooth gamepad. Input and rumble can vary by device and game.
-- **Other hosts:** Try a device that accepts BLE HID gamepads. Recognition, button mapping and rumble are not guaranteed.
+## Compatibility and troubleshooting
 
-## While playing
+- **Sender:** Android 9+ with support for a BLE GATT server and connectable advertising. An Android version number alone doesn't guarantee support. Physical input is intended for the Portal's built-in controller, not arbitrary external gamepads.
+- **Receiver:** Windows, Android, or another device that accepts BLE HID gamepads. Earlier builds were tested for XInput input and Steam's **Identify Controller** rumble on Windows 11 with an Odin 2 Portal running LineageOS. Some Android receivers have recognized OdinPad as a gamepad; input and rumble depend on the device and game.
+- **Connected but no input?** Try **Restore connection** if shown, or restart the controller connection from **Diagnostics** without removing the pairing. Windows can recognize a generic HID gamepad rather than an XInput controller. Test actual input first; re-pair only if recovery fails.
 
-- **Lights out:** Tap the moon icon once connected to black out the screen while keeping the physical controls active. This is not Android screen lock.
-- **Rumble:** Tap the vibration icon to enable game feedback. Enabling it plays a short local preview; disabling it is silent. The preview does not test feedback from the connected device.
-- **Language:** English is the default on a fresh install. Under **Settings → Appearance → Language**, choose English, Simplified Chinese, or **System default**. Unsupported system languages fall back to English.
+On the Portal, **Lights out** keeps the app active on a black screen; it isn't Android's screen lock. Touch feedback is separate from game rumble. The app defaults to English; change language in **Settings → Appearance → Language**.
 
-## If input doesn't work
-
-In OdinPad, open **Diagnostics → Restart controller connection (keeps pairing)**, then test A and the right stick again. Check Bluetooth on both devices. Only if the problem persists, remove this specific pairing on both devices, pair again in system settings, and reconnect in OdinPad.
-
-**Windows only:** Windows can identify the Odin as a generic Bluetooth gamepad rather than an XInput controller. OdinPad's **Connected** indicator doesn't tell you which Windows driver is active. Test in the game or Steam before re-pairing.
-
-See [third-party notices](THIRD-PARTY.md). OdinPad is an independent project and is not affiliated with AYN, Microsoft or Valve.
+See [third-party notices](THIRD-PARTY.md). OdinPad is an independent project and is not affiliated with AYN, Microsoft, Sony or Valve.
 
 ## Contributors
 
