@@ -4,7 +4,9 @@
 
 **One controller short? Grab your Android phone and play together.**
 
-OdinPad turns a compatible Android phone, tablet, or handheld into a Bluetooth gamepad for another device. Use the on-screen controls in **Touch Mode**, or use the built-in physical controls on an **AYN Odin 2 Portal**. OdinPad sends gamepad input over Bluetooth Low Energy (BLE HID); it doesn't stream video or require a companion app on the receiver.
+OdinPad turns a compatible Android phone, tablet, or handheld into a Bluetooth gamepad for another device. Use the on-screen controls in **Touch Mode**, or use the built-in physical controls on an **AYN Odin 2 Portal**.
+
+**Pair and play.** Install OdinPad only on the Android device you want to use as a controller. On a compatible PC or other receiving device, pair it in system Bluetooth settings and use it like a regular Bluetooth controller such as an Xbox Wireless Controller. No receiver-side app or plug-in is required. This sends controller input, not video.
 
 ## Choose your build
 
